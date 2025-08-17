@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  display: flex;
+  line-height: 1.5;
+  min-height: 100vh;
+  background: #fff;
+  color: #000;
+  justify-content: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container-task-list {
+  background-color: yellow;
+  padding: 10px;
+  padding-bottom: 20px;
+}
+
+input {
+  height: 25px;
+  margin-right: 12px;
+}
+
+#add-task {
+  padding: 2px;
+}
+
+form {
+  padding-bottom: 20px;
+}
+
+input.task-add {
+  width: 276px;
+}
+
+.tasks-list{
+  display: flex;
+}
