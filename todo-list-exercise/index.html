@@ -11,12 +11,15 @@
       <div class="container-task-list">
       <form>
         <label>Nom de la tâche :</label>
-        <input class="task-add" placeholder="Ajouter une tâche">
-        <button id="add-task">Ajouter une tache</button>
+        <input type="text" id="task" class="task-add" placeholder="Ajouter une tâche">
+        <button class="add-task">Add a task</button>
       </form>
       <div class="tasks-list">
-            <input type="checkbox" id="task" />
-            <label for="tasks">Faire ma lessive</label>
+          <div class="task-item">
+            <input type="checkbox" />
+            <label id="textTask" for="tasks">Faire ma lessive</label>
+            <button class="delete-task">Delete</button>
+          </div>
       </div>
       </div>
     </div>

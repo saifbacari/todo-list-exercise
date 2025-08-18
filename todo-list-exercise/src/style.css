@@ -19,7 +19,7 @@ button {
 }
 
 .container-task-list {
-  background-color: yellow;
+  background-color: blueviolet;
   padding: 10px;
   padding-bottom: 20px;
 }
@@ -41,6 +41,11 @@ input.task-add {
   width: 276px;
 }
 
-.tasks-list{
+.task-item{
   display: flex;
+  justify-content: space-between;
+}
+
+#delete-task{
+  margin-left: auto;
 }
